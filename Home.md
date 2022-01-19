@@ -16,11 +16,29 @@ S'informer, synthétiser, conclusion, représentation (tableau, graphique)
 - Visiteur/Anonyme/Internaute : identifie les utilisateurs qui ne sont pas authentifiés
 - Comptable: qu'il soit interne ou externe, qu'il soit le chef d'entreprise lui-même
 - Client: c'est celui qui paye, qui s'abonne à la plateforme
+- Administrateur: c'est celui qui administre la plateforme (gérer les comptes utilisateur, modifier les tarifs...)
 ## Principales fonctionnalités
+- Créer un compte : seulement les clients (entrepreneurs)
+- s'authentifier : les clients et les comptables
+- Consulter les offres d'emploi : visiteurs
+- Consulter des informations sur l'entreprise : visiteurs
+- Consulter les informations sur les tarifs (pricing) : visiteurs
+- Créer un compte administrateur: administrateur
 ## Cas d'utilisation
+Diagramme UML à produire
+pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 ## Zoning
+pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 ## Wireframes
+pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
 ## Site map
+pas seulement réaliser les schémas/diagrammes mais les expliquer, à l'oral et à l'écrit dans le dossier projet. Etapes, les choses ne sont pas dans n'importe quel ordre, définir...
+Représentation graphique de l'ensemble des écrans de l'application avec une indication du parcours de l'utilisateur d'un écran à l'autre.
+Autre représentations du site map ! fichier XML, plan du site
 ## Charte graphique
+- Typographie: choix des polices avec leurs variantes (italique, gras, +/- gras)
+- Codes couleurs: ne pas choisir trop de couleur, et en rapport avec le public
+- Contraste, accessibilité...
+- Iconographie: icones, images (Creative Commons, libres de droits)
 
 
